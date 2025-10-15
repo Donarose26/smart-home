@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHome Pro - Transform Your Home Into a Smart Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-md navbar-light bg-white shadow-lg fixed-top">
+        <div class="container-fluid px-4 px-sm-5 px-lg-5">
+            <a class="navbar-brand logo-text" href="#">logo</a>
+            
+            <div class="d-flex align-items-center order-md-2">
+                <div class="position-relative me-3 cursor-pointer">
+                    <div class="icon-wrapper">
+                        <i class="ri-shopping-cart-line text-xl text-gray-700"></i>
+                    </div>
+                    <span class="cart-badge">3</span>
+                </div>
+                <div class="icon-wrapper me-3 cursor-pointer">
+                    <i class="ri-user-line text-xl text-gray-700"></i>
+                </div>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <i class="ri-menu-line text-xl text-gray-700"></i>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse justify-content-center order-md-1" id="navbarNav">
+                <ul class="navbar-nav nav-spacing">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">Solutions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom" href="#">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative d-flex align-items-center justify-content-center overflow-hidden">
+        <div class="hero-bg position-absolute">
+            <img src="./images/background.jpg">
+        </div>
+        <div class="hero-overlay position-absolute"></div>
+        
+        <div class="position-relative text-center text-white px-4 hero-content">
+            <h1 class="hero-title mb-4">Transform Your Home Into a Smart Home</h1>
+            <p class="hero-subtitle mb-5">Experience the future of living with our cutting-edge smart home solutions. Control everything from lighting to security with just a tap.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                <button class="btn btn-primary-custom btn-lg px-5 py-3">Shop Now</button>
+                <button class="btn btn-outline-white btn-lg px-5 py-3">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-5 bg-gray-50">
+        <div class="container px-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Smart Home Categories</h2>
+                <p class="section-subtitle">Discover our comprehensive range of smart home solutions</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <div class="category-icon-wrapper mx-auto mb-3">
+                            <img src="./images/camera.jpg" alt="Security Systems" class="w-100 h-100 object-cover">
+                        </div>
+                        <h3 class="category-title mb-2">Security Systems</h3>
+                        <p class="category-description">Smart cameras, doorbells, and locks to keep your home secure</p>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <div class="category-icon-wrapper mx-auto mb-3">
+                            <img src="./images/smartlighting.jpg" alt="Smart Lighting" class="w-100 h-100 object-cover">
+                        </div>
+                        <h3 class="category-title mb-2">Smart Lighting</h3>
+                        <p class="category-description">Intelligent lighting solutions for every room in your home</p>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <div class="category-icon-wrapper mx-auto mb-3">
+                            <img src="./images/climate.jpg" alt="Climate Control" class="w-100 h-100 object-cover">
+                        </div>
+                        <h3 class="category-title mb-2">Climate Control</h3>
+                        <p class="category-description">Smart thermostats and HVAC systems for optimal comfort</p>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <div class="category-icon-wrapper mx-auto mb-3">
+                            <img src="./images/voice_assistant.jpg" alt="Voice Assistants" class="w-100 h-100 object-cover">
+                        </div>
+                        <h3 class="category-title mb-2">Voice Assistants</h3>
+                        <p class="category-description">Smart speakers and voice-controlled home automation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5 bg-white">
+        <div class="container px-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Best Selling Products</h2>
+                <p class="section-subtitle">Top-rated smart home devices loved by our customers</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="./images/cctv.jpg" alt="Smart Security Camera" class="w-100 h-100 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="product-title mb-2">Smart Security Camera Pro</h3>
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="star-rating">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <span class="review-count ms-2">(124 reviews)</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="product-price">$199.99</span>
+                                <span class="product-old-price">$249.99</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100 py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20product%20photography%20of%20smart%20light%20bulb%2C%20LED%20technology%2C%20modern%20design%2C%20white%20background%2C%20high%20quality%2C%20detailed%20view%2C%20premium%20lighting%20device%2C%20clean%20studio%20lighting%2C%20commercial%20photography%20style%2C%20sophisticated%20appearance&width=300&height=200&seq=product2&orientation=landscape" alt="Smart LED Bulb" class="w-100 h-100 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="product-title mb-2">Smart LED Bulb Set</h3>
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="star-rating">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                                <span class="review-count ms-2">(89 reviews)</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="product-price">$79.99</span>
+                                <span class="product-old-price">$99.99</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100 py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20product%20photography%20of%20smart%20thermostat%2C%20modern%20digital%20display%2C%20sleek%20design%2C%20white%20background%2C%20high%20quality%2C%20detailed%20view%2C%20premium%20climate%20control%20device%2C%20clean%20studio%20lighting%2C%20commercial%20photography%20style%2C%20sophisticated%20appearance&width=300&height=200&seq=product3&orientation=landscape" alt="Smart Thermostat" class="w-100 h-100 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="product-title mb-2">Smart Thermostat X1</h3>
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="star-rating">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <span class="review-count ms-2">(156 reviews)</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="product-price">$299.99</span>
+                                <span class="product-old-price">$349.99</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100 py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20product%20photography%20of%20smart%20speaker%2C%20voice%20assistant%20device%2C%20modern%20cylindrical%20design%2C%20white%20background%2C%20high%20quality%2C%20detailed%20view%2C%20premium%20audio%20device%2C%20clean%20studio%20lighting%2C%20commercial%20photography%20style%2C%20sophisticated%20appearance&width=300&height=200&seq=product4&orientation=landscape" alt="Smart Speaker" class="w-100 h-100 object-cover">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="product-title mb-2">Smart Speaker Hub</h3>
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="star-rating">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                                <span class="review-count ms-2">(203 reviews)</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="product-price">$149.99</span>
+                                <span class="product-old-price">$179.99</span>
+                            </div>
+                            <button class="btn btn-primary-custom w-100 py-2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-gray-50">
+        <div class="container px-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Why Choose SmartHome Pro?</h2>
+                <p class="section-subtitle">Experience the difference with our premium smart home solutions</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="text-center">
+                        <div class="feature-icon mx-auto mb-4">
+                            <i class="ri-tools-line"></i>
+                        </div>
+                        <h3 class="feature-title mb-3">Easy Installation</h3>
+                        <p class="feature-description">Simple DIY setup with step-by-step guides and video tutorials. Most devices install in under 15 minutes.</p>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-4">
+                    <div class="text-center">
+                        <div class="feature-icon mx-auto mb-4">
+                            <i class="ri-customer-service-2-line"></i>
+                        </div>
+                        <h3 class="feature-title mb-3">24/7 Support</h3>
+                        <p class="feature-description">Round-the-clock customer support with live chat, phone, and email assistance from our expert team.</p>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-4">
+                    <div class="text-center">
+                        <div class="feature-icon mx-auto mb-4">
+                            <i class="ri-links-line"></i>
+                        </div>
+                        <h3 class="feature-title mb-3">Smart Integration</h3>
+                        <p class="feature-description">Seamlessly connect with Alexa, Google Home, Apple HomeKit, and over 200+ smart home platforms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-white">
+        <div class="container testimonial-container px-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">What Our Customers Say</h2>
+                <p class="section-subtitle">Join thousands of satisfied smart home enthusiasts</p>
+            </div>
+            
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card mx-auto">
+                            <div class="testimonial-avatar mx-auto mb-3">
+                                <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20satisfied%20customer%2C%20middle-aged%20woman%2C%20friendly%20smile%2C%20business%20casual%20attire%2C%20clean%20background%2C%20high%20quality%20photography%2C%20natural%20lighting%2C%20confident%20expression&width=64&height=64&seq=customer1&orientation=squarish" alt="Sarah Johnson" class="w-100 h-100 object-cover">
+                            </div>
+                            <div class="testimonial-stars mb-3">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text mb-3">"The installation was incredibly easy and the app is so intuitive. I love being able to control my entire home from anywhere. The security features give me peace of mind when I'm traveling."</p>
+                            <h4 class="testimonial-name">Sarah Johnson</h4>
+                            <p class="testimonial-role">Homeowner, California</p>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="testimonial-card mx-auto">
+                            <div class="testimonial-avatar mx-auto mb-3">
+                                <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20satisfied%20customer%2C%20middle-aged%20man%2C%20friendly%20smile%2C%20business%20casual%20attire%2C%20clean%20background%2C%20high%20quality%20photography%2C%20natural%20lighting%2C%20confident%20expression&width=64&height=64&seq=customer2&orientation=squarish" alt="Michael Chen" class="w-100 h-100 object-cover">
+                            </div>
+                            <div class="testimonial-stars mb-3">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text mb-3">"Outstanding customer service and product quality. The smart thermostat has already saved me 30% on my energy bills. Highly recommend SmartHome Pro to anyone looking to upgrade their home."</p>
+                            <h4 class="testimonial-name">Michael Chen</h4>
+                            <p class="testimonial-role">Tech Professional, New York</p>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="testimonial-card mx-auto">
+                            <div class="testimonial-avatar mx-auto mb-3">
+                                <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20satisfied%20customer%2C%20young%20woman%2C%20friendly%20smile%2C%20business%20casual%20attire%2C%20clean%20background%2C%20high%20quality%20photography%2C%20natural%20lighting%2C%20confident%20expression&width=64&height=64&seq=customer3&orientation=squarish" alt="Emily Rodriguez" class="w-100 h-100 object-cover">
+                            </div>
+                            <div class="testimonial-stars mb-3">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text mb-3">"The voice control integration is seamless and the lighting automation has transformed our daily routines. The kids love controlling the lights with voice commands. Great investment for our family."</p>
+                            <h4 class="testimonial-name">Emily Rodriguez</h4>
+                            <p class="testimonial-role">Family Mom, Texas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+
+    <!-- Footer -->
+    <footer class="footer-section py-5">
+        <div class="container px-4">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3 class="footer-logo mb-3">logo</h3>
+                    <p class="footer-text mb-3">Transform your home into a smart home with our premium IoT devices and seamless integration solutions.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-icon">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="ri-youtube-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="footer-heading mb-3">Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Security Systems</a></li>
+                        <li><a href="#">Smart Lighting</a></li>
+                        <li><a href="#">Climate Control</a></li>
+                        <li><a href="#">Voice Assistants</a></li>
+                        <li><a href="#">Entertainment</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="footer-heading mb-3">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Installation Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="footer-heading mb-3">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="footer-divider my-4">
+           
+
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="footer-copyright mb-3 mb-md-0">&copy; 2024 SmartHome Pro. All rights reserved.</p>
+                <div class="payment-icons">
+                    <div class="payment-icon">
+                        <i class="ri-visa-line"></i>
+                    </div>
+                    <div class="payment-icon">
+                        <i class="ri-mastercard-line"></i>
+                    </div>
+                    <div class="payment-icon">
+                        <i class="ri-paypal-line"></i>
+                    </div>
+                    <div class="payment-icon">
+                        <i class="ri-apple-line"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
